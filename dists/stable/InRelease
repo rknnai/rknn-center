@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: RKNN Center
+Label: RKNN Center
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Date: Thu, 05 Nov 2026 11:51:36 +0000
+Valid-Until: Tue, 04 May 2027 11:51:36 +0000
+Description: RKNN Center packages
+MD5Sum:
+ 3c3b9275fff4e2efcb22adcb21fffbc7 486 main/binary-amd64/Packages
+ 7f5c2f4e77e364a34f0ae1a74828e868 481 main/binary-arm64/Packages
+SHA1:
+ ace7c318335337c5e19d5e5a66a425d984df127d 486 main/binary-amd64/Packages
+ 795f195d5b63c5f18cbc3cdb9c5ea97f64ee02de 481 main/binary-arm64/Packages
+SHA256:
+ ff53df410a782badd4c37ccf09bfa48045d71ad85e68a01c8ad914287cd43c3f 486 main/binary-amd64/Packages
+ 19788eca634eae8651bf4299b2b796c9f69e1423dfe19966d1bbb2d7528749c1 481 main/binary-arm64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQR2qxKp+RqF2u+IMllNdoWX/MgtvQUCauxtzAAKCRBNdoWX/Mgt
+vWYiAP9u6CjmJcptaK3MDlWTu6H9GjSPXampmUjrAEIcUbw3LgEAsSBAeYW4SV0j
+d+KyM2Xhwxl5+/r9KMoqBLHUYAiKKQg=
+=aQJS
+-----END PGP SIGNATURE-----
