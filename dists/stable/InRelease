@@ -7,8 +7,8 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Date: Thu, 05 Nov 2026 11:51:36 +0000
-Valid-Until: Tue, 04 May 2027 11:51:36 +0000
+Date: Sat, 14 Nov 2026 08:07:07 +0000
+Valid-Until: Thu, 13 May 2027 08:07:07 +0000
 Description: RKNN Center packages
 MD5Sum:
  3c3b9275fff4e2efcb22adcb21fffbc7 486 main/binary-amd64/Packages
@@ -21,8 +21,8 @@ SHA256:
  19788eca634eae8651bf4299b2b796c9f69e1423dfe19966d1bbb2d7528749c1 481 main/binary-arm64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR2qxKp+RqF2u+IMllNdoWX/MgtvQUCauxtzAAKCRBNdoWX/Mgt
-vWYiAP9u6CjmJcptaK3MDlWTu6H9GjSPXampmUjrAEIcUbw3LgEAsSBAeYW4SV0j
-d+KyM2Xhwxl5+/r9KMoqBLHUYAiKKQg=
-=aQJS
+iHUEARYKAB0WIQR2qxKp+RqF2u+IMllNdoWX/MgtvQUCavgWrwAKCRBNdoWX/Mgt
+vScaAQCBea+nojYnpus+a86I2gnvmwQ3FNv6AoTxPZ+SCNpGugD9GqTJhA7IeapY
+hwDkJmHW7bkwRRcGrGs/AOLRNPY72wg=
+=F/Pd
 -----END PGP SIGNATURE-----

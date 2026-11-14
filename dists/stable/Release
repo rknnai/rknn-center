@@ -4,8 +4,8 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Date: Thu, 05 Nov 2026 11:51:36 +0000
-Valid-Until: Tue, 04 May 2027 11:51:36 +0000
+Date: Sat, 14 Nov 2026 08:07:07 +0000
+Valid-Until: Thu, 13 May 2027 08:07:07 +0000
 Description: RKNN Center packages
 MD5Sum:
  3c3b9275fff4e2efcb22adcb21fffbc7 486 main/binary-amd64/Packages
