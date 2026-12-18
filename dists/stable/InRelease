@@ -7,22 +7,22 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Date: Sat, 14 Nov 2026 08:07:07 +0000
-Valid-Until: Thu, 13 May 2027 08:07:07 +0000
+Date: Fri, 18 Dec 2026 11:14:50 +0000
+Valid-Until: Wed, 16 Jun 2027 11:14:50 +0000
 Description: RKNN Center packages
 MD5Sum:
- 3c3b9275fff4e2efcb22adcb21fffbc7 486 main/binary-amd64/Packages
- 7f5c2f4e77e364a34f0ae1a74828e868 481 main/binary-arm64/Packages
+ eb7a257ec61553be574a7b8af9cb0f19 495 main/binary-amd64/Packages
+ a4f2707091cd6de67261207a20c1cbad 490 main/binary-arm64/Packages
 SHA1:
- ace7c318335337c5e19d5e5a66a425d984df127d 486 main/binary-amd64/Packages
- 795f195d5b63c5f18cbc3cdb9c5ea97f64ee02de 481 main/binary-arm64/Packages
+ 3b93599c05da5a1c2347a648ab5b54f8dc44383b 495 main/binary-amd64/Packages
+ bbd15e1217512b3144a2adf4b52812d6525c18e1 490 main/binary-arm64/Packages
 SHA256:
- ff53df410a782badd4c37ccf09bfa48045d71ad85e68a01c8ad914287cd43c3f 486 main/binary-amd64/Packages
- 19788eca634eae8651bf4299b2b796c9f69e1423dfe19966d1bbb2d7528749c1 481 main/binary-arm64/Packages
+ 30fc1278095ac4dea054b3a3b7b4cebe06b364086a3f913f7e181f6a28ba8f67 495 main/binary-amd64/Packages
+ 2773600c093b05d7e4e28977a23118341478190d44d44d73f90454566fb14213 490 main/binary-arm64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR2qxKp+RqF2u+IMllNdoWX/MgtvQUCavgWrwAKCRBNdoWX/Mgt
-vScaAQCBea+nojYnpus+a86I2gnvmwQ3FNv6AoTxPZ+SCNpGugD9GqTJhA7IeapY
-hwDkJmHW7bkwRRcGrGs/AOLRNPY72wg=
-=F/Pd
+iHUEARYKAB0WIQR2qxKp+RqF2u+IMllNdoWX/MgtvQUCayUeEQAKCRBNdoWX/Mgt
+vcPCAP9/m73LV8+Ucr7SokgeO0i2CynognSckXKLx4Cx20ArtAEA1ZGTGhrLL+6J
+XmFwqTW4aP5tDWhbAK2qohvB+4DXJwc=
+=nMUW
 -----END PGP SIGNATURE-----

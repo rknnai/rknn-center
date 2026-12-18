@@ -1,11 +1,11 @@
 Package: rknn-center
-Version: 0.3.0
+Version: 0.4.0
 Architecture: amd64
-Filename: pool/stable/main/rknn-center_0.3.0_amd64.deb
-Size: 47530100
-SHA256: f12e8a9a45e91ec2a8b25289dddc44c618fcd0b46f4d715700dea3215e28c0c4
-Depends: systemd, util-linux, libc6 (>= 2.34), libgcc-s1, libglib2.0-0, libgtk-3-0, libwebkit2gtk-4.1-0, libayatana-appindicator3-1, libusb-1.0-0, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils, adb
+Filename: pool/stable/main/rknn-center_0.4.0_amd64.deb
+Size: 48589736
+SHA256: c44d9b50b51a07f1ebac024a8c0f45802d027a70e801ae9ba9c9da2a8e170093
+Depends: systemd, util-linux, libc6 (>= 2.34), libgcc-s1, libglib2.0-0, libgtk-3-0, libwebkit2gtk-4.1-0, libayatana-appindicator3-1, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils, adb, libssl3, libusb-1.0-0
 Conflicts: rknn3-center
 Replaces: rknn3-center
-Provides: rknn3-center (= 0.3.0)
+Provides: rknn3-center (= 0.4.0)
 

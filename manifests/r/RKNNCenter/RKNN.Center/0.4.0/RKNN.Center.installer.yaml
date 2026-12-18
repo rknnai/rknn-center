@@ -1,0 +1,12 @@
+PackageIdentifier: RKNN.Center
+PackageVersion: 0.4.0
+InstallerType: nullsoft
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://rknnai.github.io/rknn-center/packages/x86_64-pc-windows-gnullvm/RKNN-Center_0.4.0_windows-x86_64_setup.exe
+    InstallerSha256: b202e048bbab69f9522acc6ff9372bb5c49da74ee99f206619fb00344fbbee7f
+    InstallerSwitches:
+      Silent: /S
+ManifestType: installer
+ManifestVersion: 1.6.0
